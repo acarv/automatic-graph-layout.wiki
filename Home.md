@@ -1,1 +1,3 @@
-Nothing done yet... MDS label access was already solved...
+Welcome to the automatic-graph-layout wiki!
+
+[[Q&A page]] - a place for questions and, hopefully, answers ;)
